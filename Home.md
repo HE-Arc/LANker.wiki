@@ -4,7 +4,7 @@ Wiki du projet LANker (2019-2020) réalisé par Artan Sadiku, Nicolas Praz et Ni
 *  [Cahier des charges](Cahier_des_charges)
 *  [Maquette](Maquette)
 *  [Conception](Conception)
-*  [Descriptif détaillé](Descriptif détaillé)
+*  [Descriptif détaillé](descriptif_detaille)
 *  [Déploiement](Deploiement)
 *  [Documentation](Documentation)
 *  [État du logiciel et extensions possible](etatlogext)
