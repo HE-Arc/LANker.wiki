@@ -1,6 +1,6 @@
 Pour visualiser la maquettes :
-*  Ouvrir le fichier HTMLs
-*  Clique droit -> Enregistrer sous
-*  Double cliquer sur le fichier HTML télécharger
+*  Télécharger le fichier zip "Maquette"
+*  Dé-zipper le fichier 
+*  Double cliquer sur le fichier HTML
 
 [Maquette](https://github.com/HE-Arc/LANker/wiki/lanker_site_mockup.zip)
