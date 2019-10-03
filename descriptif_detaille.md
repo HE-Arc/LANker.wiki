@@ -31,6 +31,8 @@
         * heure
         * description
         * image
+    * rechercher une LAN
+        * recherche par nom
 
 ## Fonctionnalité supplémentaire
 * Compte utilisateur
@@ -42,6 +44,7 @@
 * LAN Party
     * privée
     * limite de personnes
+    * recherche avancée
 * Invitation a une LAN
     * par email
         * génération de lien unique (token)
