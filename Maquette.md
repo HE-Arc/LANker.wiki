@@ -3,4 +3,4 @@ Pour visualiser la maquettes :
 *  Clique droit -> Enregistrer sous
 *  Double cliquer sur le fichier HTML télécharger
 
-[lanker_site_mockup.html]()
+[[https://github.com/HE-Arc/LANker/wiki/lanker_site_mockup.html|alt=Maquette]]
