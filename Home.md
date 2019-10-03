@@ -1,1 +1,42 @@
-LANker wiki home page!
+Wiki du projet LANker (2019-2020) réalisé par Artan Sadiku, Nicolas Praz et Nicolas Minnig
+
+# Table of content
+*  [Cahier des charges](Cahier_des_charges)
+*  [Maquette](Maquette)
+*  [Conception](Conception)
+*  [Descriptif détaillé](Descriptif détaillé)
+*  [Déploiement](Deploiement)
+*  [Documentation](Documentation)
+*  [État du logiciel et extensions possible](etatlogext)
+# Dépendances
+Langages: HTML5, CSS 3, PHP et JavaScript.
+
+Configuration du serveur local :
+* Laragon version 4.0.16
+* PHP version PHP 7.3.10
+* Apache version 2.4.35
+* phpMyAdmin version 4.9.1
+* HeidiSQL version 10.2.0
+* MySQL version 5.7.24
+
+Configuration du serveur :
+* à compléter
+
+Environnement de développement
+*  Atom version 1.40.1
+
+Outil(s)
+*  Git
+*  PuTTY (connexion au serveur web)
+*  WinSCP
+*  Composer (installation de framework)
+
+Toolkit(s)
+*  à voir
+
+Framework
+*  Laravel version 6.0.3
+*  Bootstrap version 4.3.1 (modification du CSS mis a disposition)
+
+API(s)
+*  IGDB, base de données de jeux vidéos.
