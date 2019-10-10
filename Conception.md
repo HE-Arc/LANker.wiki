@@ -3,5 +3,5 @@ Nous avons prévu pour le uses cases trois acteurs principaux : L'utilisateur au
 [[https://github.com/HE-Arc/LANker/wiki/img/uc_LANker.png|alt=UseCase]] 
 
 # Modèle des données
-Nous avons prévu le modèle entité relation suivant pour la base de donnée : 
+## Modèle Entité Relation 
 [[https://github.com/HE-Arc/LANker/wiki/img/er_LANker.png|alt=EntityRelation]] 
