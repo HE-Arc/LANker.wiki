@@ -5,4 +5,5 @@ Pour visualiser les maquettes :
 *  Naviguer les différentes maquettes via les flèches en haut à droite
 
 [Maquette](https://github.com/HE-Arc/LANker/wiki/lanker_site_mockup.zip) 
+
 [Maquette Mobile](https://github.com/HE-Arc/LANker/wiki/lanker_site_mobile_mockup.zip) 
