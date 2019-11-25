@@ -31,7 +31,7 @@ Outil(s)
 *  Git bash (connexion à distance sur le serveur en ssh)
 
 Toolkit(s)
-*  à voir
+*  Fontawesome 5.11.t
 
 Framework
 *  Laravel version 6.0.3
