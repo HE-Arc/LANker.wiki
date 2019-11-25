@@ -27,9 +27,8 @@ Environnement de développement
 
 Outil(s)
 *  Git
-*  PuTTY (connexion au serveur web)
-*  WinSCP
 *  Composer (installation de framework)
+*  Git bash (connexion à distance sur le serveur en ssh)
 
 Toolkit(s)
 *  à voir
