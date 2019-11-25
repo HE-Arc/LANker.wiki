@@ -15,6 +15,7 @@ Les utilisateurs pourront créer un compte, qui leur permettra de rejoindre des 
 
 ## Fonctionnalité supplémentaire
 * Compte utilisateur
+    * jeu préféré
 * LAN Party
     * privée
     * limite de personnes
