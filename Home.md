@@ -38,5 +38,8 @@ Framework
 *  Laravel version 6.0.3
 *  Bootstrap version 4.3.1 (modification du CSS mis a disposition)
 
+Admin package
+* Voyager version 1.3
+
 API(s)
 *  IGDB, base de données de jeux vidéos.
