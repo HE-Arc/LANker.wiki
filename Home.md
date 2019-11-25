@@ -35,7 +35,7 @@ Toolkit(s)
 
 Framework
 *  Laravel version 6.0.3
-*  Bootstrap version 4.3.1 (modification du CSS mis a disposition)
+*  Bootstrap version 4.3.1
 
 Admin package
 * Voyager version 1.3
