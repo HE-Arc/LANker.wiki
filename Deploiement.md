@@ -17,6 +17,12 @@ Ensuite, créer la base de donnée et lancer les migrations avec `php artisan mi
 Installation : `php artisan voyager:install --with-dummy`
 
 Création d'un administrateur: `php artisan voyager:admin your@email.com --create`
+
+### Images du site
+Dé-zipper l'archive contenant les images dans le dossier  `storage/app/public`.
+
+Archive des images : [lanker_images.zip](https://github.com/HE-Arc/LANker/wiki/img/lanker_images.zip)
+
 ### API IGDB
 génération du fichier de configration (`config/igdb.php`): 
 
