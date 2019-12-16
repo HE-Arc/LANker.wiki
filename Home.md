@@ -37,7 +37,7 @@ Framework
 *  Laravel version 6.0.3
 *  Bootstrap version 4.3.1
 
-Admin package
+Laravel plugin(s)
 * Voyager version 1.3
 
 API(s)
