@@ -1,4 +1,8 @@
 ## Généralités
+### Voyager
+Installation : `php artisan voyager:install --with-dummy`
+
+Création d'un administrateur: `php artisan voyager:admin your@email.com --create`
 ### API IGDB
 génération du fichier de configration (config/igdb.php): 
 
