@@ -18,7 +18,7 @@ Les fonctionnalités suivantes ont été implémenté :
 		* affichage de l'événement
 		* modification des informations de l'événement
 		* suppression d'un événement
-	* événement privé ou publique
+	* événement privé (accessible depuis profil) ou publique
 	* jeux dans l'événement (récupéré de IGDB)
 	* Invitation par mail à un événement
 	* recherche d'événement
