@@ -26,8 +26,8 @@ Les fonctionnalités suivantes ont été implémenté :
 
 ## Améliorations possibles
  * Événement
-	 * invitation via le site
-	 * recherche avancé
+	 * invitation via le site (notifications)
+	 * recherche avancée
 		 * catégorie, jeux, etc...
 	 * relancer un événement expiré
 	 * tri des événements par proximité (avec de la localisation)
