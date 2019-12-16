@@ -5,3 +5,6 @@ Nous avons prévu pour le uses cases trois acteurs principaux : L'utilisateur au
 # Modèle des données
 ## Modèle Entité Relation 
 [[https://github.com/HE-Arc/LANker/wiki/img/er_LANker.png|alt=EntityRelation]] 
+
+## Modèle physique des données
+[[https://github.com/HE-Arc/LANker/wiki/img/modele_donnee_LANker.png|alt=ModelePhysique]] 

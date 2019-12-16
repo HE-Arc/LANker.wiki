@@ -27,16 +27,18 @@ Environnement de développement
 
 Outil(s)
 *  Git
-*  PuTTY (connexion au serveur web)
-*  WinSCP
 *  Composer (installation de framework)
+*  Git bash (connexion à distance sur le serveur en ssh)
 
 Toolkit(s)
-*  à voir
+*  Fontawesome version 5.11.2
 
 Framework
 *  Laravel version 6.0.3
-*  Bootstrap version 4.3.1 (modification du CSS mis a disposition)
+*  Bootstrap version 4.3.1
+
+Admin package
+* Voyager version 1.3
 
 API(s)
 *  IGDB, base de données de jeux vidéos.
