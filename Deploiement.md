@@ -1,8 +1,8 @@
 ## Généralités
-### Composer
+### Initialisation
 Pour commencer, lancer les commandes `composer update` et `composer install`
 
-Ensuite, lancer les migrations avec `php artisan migrate`
+Ensuite, créer la base de donnée et lancer les migrations avec `php artisan migrate`
 ### Voyager
 Installation : `php artisan voyager:install --with-dummy`
 
