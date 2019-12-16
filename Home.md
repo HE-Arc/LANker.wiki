@@ -7,7 +7,7 @@ Wiki du projet LANker (2019-2020) réalisé par Artan Sadiku, Nicolas Praz et Ni
 *  [Descriptif détaillé](descriptif_detaille)
 *  [Déploiement](Deploiement)
 *  [État du logiciel et extensions possible](etatlogext)
-*  [Presentation](https://github.com/HE-Arc/LANker/wiki/Présentation_Lanker.pptx)
+*  [Presentation](https://github.com/HE-Arc/LANker/wiki/presentation_lanker.zip)
 # Dépendances
 Langages: HTML5, CSS 3, PHP et JavaScript.
 
