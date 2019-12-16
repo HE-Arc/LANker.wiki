@@ -43,3 +43,4 @@ Laravel plugin(s)
 API(s)
 *  [IGDB](https://api.igdb.com/), base de données de jeux vidéos.
    * [Wrapper Laravel](https://github.com/marcreichel/igdb-laravel)
+* [Ajax AutoComplete for jQuery](https://www.devbridge.com/sourcery/components/jquery-autocomplete/)
