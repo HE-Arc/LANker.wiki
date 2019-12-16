@@ -27,9 +27,8 @@ Environnement de développement
 *  Atom version 1.40.1
 
 Outil(s)
-*  Git
+*  Git / Git bash
 *  Composer (installation de framework)
-*  Git bash (connexion à distance sur le serveur en ssh)
 
 Toolkit(s)
 *  Fontawesome version 5.11.2
