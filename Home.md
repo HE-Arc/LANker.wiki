@@ -12,14 +12,16 @@ Langages: HTML5, CSS 3, PHP et JavaScript.
 
 Configuration du serveur local :
 * Laragon version 4.0.16
-* PHP version PHP 7.3.10
+* PHP version 7.3.10
 * Apache version 2.4.35
 * phpMyAdmin version 4.9.1
 * HeidiSQL version 10.2.0
 * MySQL version 5.7.24
 
 Configuration du serveur :
-* à compléter
+* Nginx version 1.14.0
+* PHP version 7.2.24
+* MySQL version 5.7.28
 
 Environnement de développement
 *  Atom version 1.40.1
