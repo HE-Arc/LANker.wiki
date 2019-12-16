@@ -42,3 +42,4 @@ Admin package
 
 API(s)
 *  IGDB, base de données de jeux vidéos.
+   * [Wrapper Laravel](https://github.com/marcreichel/igdb-laravel)
