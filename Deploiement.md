@@ -11,7 +11,7 @@ génération du fichier de configration (`config/igdb.php`):
 Dans le fichier, changer `api_token` à `env('IGDB_TOKEN', '625d5912c042a63ff683f937bea915f4')`
 ### Configuration du serveur de mail
 La configuration du serveur de mail se fait dans le fichier `.env`.
-
+pour plus d'infos voir (par exemple): [How to send an Email in Laravel using Gmail SMTP Server](https://medium.com/@agavitalis/how-to-send-an-email-in-laravel-using-gmail-smtp-server-53d962f01a0c)
 ## Déploiement local
 
 ## Déploiement serveur
