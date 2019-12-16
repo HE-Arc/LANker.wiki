@@ -24,7 +24,7 @@ Les fonctionnalités suivantes ont été implémenté :
 	* recherche d'événement
 * Page d'administration
 
-Améliorations possibles
+## Améliorations possibles
  * Événement
 	 * invitation via le site
 	 * recherche avancé
