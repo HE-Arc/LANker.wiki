@@ -1,3 +1,13 @@
+## Déploiement local
+Cloner la dernière version du site (master) dans le dossier www du serveur web local.
+
+Ne pas oublier d'installer les dépendances (voir ci-dessous).
+
+## Déploiement serveur
+Télécharger le projet zippé depuis la branche de déploiement (deploy) et le dé-zipper dans le fichier www du serveur web.
+
+Ne pas oublier d'installer les dépendances (voir ci-dessous).
+
 ## Généralités
 ### Initialisation
 Pour commencer, lancer les commandes `composer update` et `composer install`
@@ -17,6 +27,3 @@ Dans le fichier, changer `api_token` à `env('IGDB_TOKEN', '625d5912c042a63ff683
 La configuration du serveur de mail se fait dans le fichier `.env`.
 
 Pour plus d'infos voir (par exemple): [How to send an Email in Laravel using Gmail SMTP Server](https://medium.com/@agavitalis/how-to-send-an-email-in-laravel-using-gmail-smtp-server-53d962f01a0c)
-## Déploiement local
-
-## Déploiement serveur
