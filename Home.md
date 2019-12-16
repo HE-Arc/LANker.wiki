@@ -38,8 +38,8 @@ Framework
 *  Bootstrap version 4.3.1
 
 Laravel plugin(s)
-* Voyager version 1.3
+* [Voyager](https://voyager.devdojo.com/) version 1.3
 
 API(s)
-*  IGDB, base de données de jeux vidéos.
+*  [IGDB](https://api.igdb.com/), base de données de jeux vidéos.
    * [Wrapper Laravel](https://github.com/marcreichel/igdb-laravel)
