@@ -1,6 +1,6 @@
 Wiki du projet LANker (2019-2020) réalisé par Artan Sadiku, Nicolas Praz et Nicolas Minnig
 
-Lien vers le site déployé : [LANker](lanker.srvz-webapp.he-arc.ch)
+Lien vers le site déployé : [LANker](https://lanker.srvz-webapp.he-arc.ch)
 
 # Table of content
 *  [Cahier des charges](Cahier_des_charges)
