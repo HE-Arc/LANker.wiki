@@ -1,4 +1,4 @@
-## Fonctionnalité de base
+## Fonctionnalités de base
 * Compte utilisateur
     * création
         * formulaire d'inscription
@@ -34,7 +34,7 @@
     * rechercher une LAN
         * recherche par nom
 
-## Fonctionnalité supplémentaire
+## Fonctionnalités supplémentaire
 * Compte utilisateur
     * description
     * statistiques
